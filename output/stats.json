@@ -1,31 +1,31 @@
 {
-  "updated_at": "2026-11-28 10:50:57",
-  "total_channels": 4313,
+  "updated_at": "2026-11-29 09:27:21",
+  "total_channels": 4276,
   "total_lines": 4956,
   "removed_promo": 167,
   "removed_bad_url": 36,
   "selection": {
-    "bad_lines_dropped": 643,
-    "channels_dropped": 263
+    "bad_lines_dropped": 680,
+    "channels_dropped": 274
   },
   "logos": {
-    "channels_with_logo": 4306,
+    "channels_with_logo": 4269,
     "logo_index": 2549
   },
   "health": {
-    "total": 4828,
-    "ok": 840,
-    "bad": 628,
-    "unknown": 3360,
+    "total": 4831,
+    "ok": 842,
+    "bad": 664,
+    "unknown": 3325,
     "ipv6_available": false,
     "ipv6_skipped": 1174
   },
   "groups": {
-    "地方频道": 2085,
-    "卫视频道": 772,
-    "港澳台": 754,
-    "央视频道": 499,
-    "电影频道": 95,
+    "地方频道": 2047,
+    "卫视频道": 774,
+    "港澳台": 751,
+    "央视频道": 502,
+    "电影频道": 94,
     "体育频道": 25,
     "动画频道": 19,
     "经典剧场": 18,
@@ -38,7 +38,7 @@
   "variants": {
     "cctv-sat": {
       "channels": 81,
-      "lines": 1268,
+      "lines": 1273,
       "groups": [
         "卫视频道",
         "央视频道"
