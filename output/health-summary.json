@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-07 09:58:45",
-  "total": 4821,
-  "ok": 738,
-  "bad": 664,
-  "unknown": 3419,
+  "checked_at": "2026-12-08 14:50:15",
+  "total": 4827,
+  "ok": 794,
+  "bad": 663,
+  "unknown": 3370,
   "ipv6_available": false,
   "ipv6_skipped": 1174
 }
