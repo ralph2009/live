@@ -1,37 +1,37 @@
 {
-  "updated_at": "2026-12-08 14:50:19",
-  "total_channels": 4278,
-  "total_lines": 4954,
+  "updated_at": "2026-12-09 12:56:16",
+  "total_channels": 4273,
+  "total_lines": 4948,
   "removed_promo": 167,
   "removed_bad_url": 36,
   "selection": {
-    "bad_lines_dropped": 676,
-    "channels_dropped": 274
+    "bad_lines_dropped": 675,
+    "channels_dropped": 275
   },
   "logos": {
-    "channels_with_logo": 4271,
+    "channels_with_logo": 4266,
     "logo_index": 2602
   },
   "health": {
-    "total": 4827,
-    "ok": 794,
-    "bad": 663,
-    "unknown": 3370,
+    "total": 4822,
+    "ok": 838,
+    "bad": 662,
+    "unknown": 3322,
     "ipv6_available": false,
     "ipv6_skipped": 1174
   },
   "groups": {
-    "地方频道": 2054,
-    "卫视频道": 771,
-    "港澳台": 750,
-    "央视频道": 500,
+    "地方频道": 2049,
+    "卫视频道": 770,
+    "港澳台": 752,
+    "央视频道": 501,
     "电影频道": 94,
     "体育频道": 25,
     "动画频道": 20,
-    "纪录频道": 18,
     "经典剧场": 18,
+    "纪录频道": 17,
     "少儿频道": 15,
-    "音乐频道": 8,
+    "音乐频道": 7,
     "游戏频道": 3,
     "解说频道": 2
   },
@@ -51,7 +51,7 @@
     {
       "source": "vbskycn-iptv4",
       "ok": true,
-      "raw": 336
+      "raw": 330
     },
     {
       "source": "guovin-iptv-api",
