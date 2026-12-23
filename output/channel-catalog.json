@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21 07:44:52",
+  "updated_at": "2026-12-23 08:36:48",
   "source": "http://tvlive.fengcaizb.com/channels/gqds3.gz",
-  "total_raw": 1790,
-  "total_kept": 1743,
+  "total_raw": 1797,
+  "total_kept": 1750,
   "removed_promo": 47,
   "groups": {
     "央视频道": 34,
     "卫视频道": 34,
-    "超清频道": 46,
+    "超清频道": 53,
     "广东地区": 111,
     "浙江地区": 74,
     "上海地区": 24,
@@ -737,6 +737,12 @@
       "id": "60a4f97eef3a7c2848546541"
     },
     {
+      "title": "CCTV-4K超高清",
+      "group": "超清频道",
+      "num": 160,
+      "id": "5da03891cc7a537d0a804a4e"
+    },
+    {
       "title": "湖南卫视4K",
       "group": "超清频道",
       "num": 162,
@@ -747,6 +753,42 @@
       "group": "超清频道",
       "num": 166,
       "id": "695ccc776ac652e13b8d63fb"
+    },
+    {
+      "title": "深圳卫视4K",
+      "group": "超清频道",
+      "num": 167,
+      "id": "6b28c86ea48e90d032401eb1"
+    },
+    {
+      "title": "北京卫视4K",
+      "group": "超清频道",
+      "num": 168,
+      "id": "6b28c904a48e90d032401eb2"
+    },
+    {
+      "title": "四川卫视4K",
+      "group": "超清频道",
+      "num": 169,
+      "id": "6b28ca42a48e90d032401eb3"
+    },
+    {
+      "title": "东方卫视4K",
+      "group": "超清频道",
+      "num": 170,
+      "id": "6b28cb66a48e90d032401eb4"
+    },
+    {
+      "title": "江苏卫视4K",
+      "group": "超清频道",
+      "num": 171,
+      "id": "6b28cd11a48e90d032401eb5"
+    },
+    {
+      "title": "天津卫视4K",
+      "group": "超清频道",
+      "num": 176,
+      "id": "6b28d09ba48e90d032401eba"
     },
     {
       "title": "广东珠江",
