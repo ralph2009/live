@@ -1,44 +1,44 @@
 {
-  "updated_at": "2026-12-23 08:36:48",
-  "total_channels": 4241,
-  "total_lines": 4945,
-  "removed_promo": 168,
+  "updated_at": "2026-12-24 08:33:06",
+  "total_channels": 4227,
+  "total_lines": 4929,
+  "removed_promo": 167,
   "removed_bad_url": 36,
   "selection": {
-    "bad_lines_dropped": 704,
-    "channels_dropped": 291
+    "bad_lines_dropped": 702,
+    "channels_dropped": 285
   },
   "logos": {
-    "channels_with_logo": 4234,
-    "logo_index": 2549
+    "channels_with_logo": 4221,
+    "logo_index": 2602
   },
   "health": {
-    "total": 4819,
-    "ok": 773,
-    "bad": 687,
-    "unknown": 3359,
+    "total": 4805,
+    "ok": 763,
+    "bad": 685,
+    "unknown": 3357,
     "ipv6_available": false,
     "ipv6_skipped": 1174
   },
   "groups": {
-    "地方频道": 2022,
+    "地方频道": 2014,
     "卫视频道": 766,
     "港澳台": 750,
-    "央视频道": 503,
-    "电影频道": 98,
+    "央视频道": 500,
+    "电影频道": 96,
     "体育频道": 25,
     "动画频道": 21,
     "纪录频道": 16,
     "经典剧场": 15,
     "少儿频道": 13,
-    "音乐频道": 7,
+    "音乐频道": 6,
     "游戏频道": 3,
     "解说频道": 2
   },
   "variants": {
     "cctv-sat": {
       "channels": 81,
-      "lines": 1268,
+      "lines": 1265,
       "groups": [
         "卫视频道",
         "央视频道"
@@ -51,7 +51,7 @@
     {
       "source": "vbskycn-iptv4",
       "ok": true,
-      "raw": 325
+      "raw": 302
     },
     {
       "source": "guovin-iptv-api",
