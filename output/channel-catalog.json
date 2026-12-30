@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-24 08:33:04",
+  "updated_at": "2026-12-30 09:26:27",
   "source": "http://tvlive.fengcaizb.com/channels/gqds3.gz",
-  "total_raw": 1797,
-  "total_kept": 1750,
+  "total_raw": 1798,
+  "total_kept": 1751,
   "removed_promo": 47,
   "groups": {
     "央视频道": 34,
     "卫视频道": 34,
-    "超清频道": 53,
+    "超清频道": 54,
     "广东地区": 111,
     "浙江地区": 74,
     "上海地区": 24,
@@ -783,6 +783,12 @@
       "group": "超清频道",
       "num": 171,
       "id": "6b28cd11a48e90d032401eb5"
+    },
+    {
+      "title": "江西卫视4K",
+      "group": "超清频道",
+      "num": 174,
+      "id": "6b28cfefa48e90d032401eb8"
     },
     {
       "title": "天津卫视4K",
