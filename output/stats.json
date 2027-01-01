@@ -1,36 +1,36 @@
 {
-  "updated_at": "2026-12-31 09:11:18",
-  "total_channels": 4243,
-  "total_lines": 4940,
+  "updated_at": "2027-01-01 09:30:10",
+  "total_channels": 4244,
+  "total_lines": 4938,
   "removed_promo": 167,
   "removed_bad_url": 36,
   "selection": {
-    "bad_lines_dropped": 697,
-    "channels_dropped": 293
+    "bad_lines_dropped": 694,
+    "channels_dropped": 285
   },
   "logos": {
-    "channels_with_logo": 4236,
+    "channels_with_logo": 4237,
     "logo_index": 2602
   },
   "health": {
-    "total": 4816,
-    "ok": 814,
-    "bad": 681,
-    "unknown": 3321,
+    "total": 4813,
+    "ok": 819,
+    "bad": 678,
+    "unknown": 3316,
     "ipv6_available": false,
     "ipv6_skipped": 1174
   },
   "groups": {
-    "地方频道": 2017,
+    "地方频道": 2022,
     "卫视频道": 770,
-    "港澳台": 756,
+    "港澳台": 753,
     "央视频道": 501,
-    "电影频道": 96,
+    "电影频道": 95,
     "体育频道": 25,
-    "动画频道": 22,
+    "动画频道": 21,
     "纪录频道": 17,
     "经典剧场": 15,
-    "少儿频道": 12,
+    "少儿频道": 13,
     "音乐频道": 7,
     "游戏频道": 3,
     "解说频道": 2
@@ -51,7 +51,7 @@
     {
       "source": "vbskycn-iptv4",
       "ok": true,
-      "raw": 298
+      "raw": 304
     },
     {
       "source": "guovin-iptv-api",
@@ -80,14 +80,14 @@
     }
   ],
   "catalog": {
-    "total_raw": 1798,
-    "total_kept": 1751,
+    "total_raw": 1795,
+    "total_kept": 1748,
     "removed_promo": 47,
     "groups": {
       "央视频道": 34,
       "卫视频道": 34,
       "超清频道": 54,
-      "广东地区": 111,
+      "广东地区": 108,
       "浙江地区": 74,
       "上海地区": 24,
       "江苏地区": 93,
